@@ -1,12 +1,7 @@
-# Technical/analytical handover
+# Sponsor decision and technical handover
 
-## Your required work
-Write concise recommendations for stock review and describe data freshness and purchasing factors not included (lead time, active POs, demand).
+Decision: Give the inventory supervisor a prioritised stock exception list to investigate; do not order stock or claim savings.
 
-## Evidence to record
-- Decisions and rationale specific to the project
-- Actual source/implementation or evidence paths
-- Findings, validation results and limitations (do not invent outcomes)
+Write a 300–500 word sponsor memo with 3 measured findings, 2 next actions and one risk/unknown. Report target achievements and misses, recommend pilot/rework/retain where appropriate. Include practical runbook and known constraints.
 
-## Participant notes
-Complete this document during delivery; replace these prompts with evidence.
+`docs/04-handover/recommendation.md` — top five review priorities, evidence and three missing decision inputs.

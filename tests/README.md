@@ -1,7 +1,3 @@
-# Validation tests
+# Testing
 
-Implement or document checks with expected results, actual results and evidence paths:
-- Model has no inflated row counts caused by joins; source total and item count reconciled.
-- KPI definitions include boundary, units, exclusions and cost meaning.
-- Report has actionable item-level review table and correct filter behaviour.
-- At least five item-level validations and one independent aggregate validation recorded.
+Execute T1–T5 defined in [acceptance criteria](../project/ACCEPTANCE_CRITERIA.md). Keep any synthetic logic fixtures explicitly labelled and separate from observed data. Record actual results in [test-results template](../docs/03-validation/test_results.csv), and include reproducible test code or independent checks as appropriate.
