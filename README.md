@@ -1,0 +1,55 @@
+# MTL-IND-BI-005 — Inventory Replenishment Dashboard
+
+**Mettelo Individual Project** | Business Intelligence | Beginner–Intermediate | 7–10 days | 1 participant
+
+## Challenge
+A wholesaler holds stock across products but the supervisor cannot quickly see which stock items have reached their reorder threshold. A compact exception report should support purchasing review without automatically placing orders.
+
+Identify stock items at or below their configured reorder level and quantify indicative replenishment needs using current inventory holdings.
+
+## Business decision
+Which items should purchasing staff review first, and what is the indicative shortfall against target?
+
+## Core objectives
+1. Export and profile two tables; set one-to-one relationship by stock item ID; reconcile missing names and duplicates.
+2. Define reorder flag (quantity on hand <= reorder level, with explicit boundary), stockout flag (quantity <= 0), indicative units to target max(target-current,0) for flagged items; estimate indicative cost using LastCostPrice where valid.
+3. Build one dashboard page containing inventory KPIs, flagged items ranked by indicative replenishment requirement, filterable item/bin view, and a review table with underlying quantities.
+4. Validate dashboard totals against independent SQL/Excel checks and manually verify at least five items including threshold equality, no stock and sufficient stock where present.
+5. Write concise recommendations for stock review and describe data freshness and purchasing factors not included (lead time, active POs, demand).
+
+## Official / published dataset
+[Microsoft Wide World Importers SQL Server sample database (fictional wholesale operations)](https://learn.microsoft.com/en-us/sql/samples/wide-world-importers-oltp-install-configure)
+
+Microsoft SQL Server sample repository MIT: https://github.com/microsoft/sql-server-samples/blob/master/license.txt. Preserve license/copyright notices if distributing sample materials; mark data fictional.
+
+Raw data is sourced from the provider using the acquisition instructions, not bundled in this specification repo. Use the specified manageable subset. Source metadata must be captured before analysis.
+
+## Core deliverables
+- One-page interactive Power BI report or free equivalent with exception table.
+- KPI dictionary, model diagram and independent reconciliation.
+- One-page purchasing review memo.
+
+## Recommended stack
+SQL Server Express/Developer if supported, SQL, Power BI Desktop (Windows) or free local BI equivalent; CSV export.
+
+The core solution must be achievable without a required paid API, cloud subscription or production deployment. A local/free equivalent is acceptable. Timebox optional extensions; do not expand the scope.
+
+## Start here
+- [Business case study](project/BUSINESS_CONTEXT.md)
+- [Project brief](project/PROJECT_BRIEF.md)
+- [Required deliverables](project/DELIVERABLES.md)
+- [Acceptance criteria](project/ACCEPTANCE_CRITERIA.md)
+- [Repository structure](project/REPOSITORY_STRUCTURE.md)
+- [Data acquisition and source licence](data/README.md)
+- [Individual contribution standard](CONTRIBUTIONS.md)
+- [Submission guide](submission/SUBMISSION_GUIDE.md)
+- [Final submission template](submission/FINAL_SUBMISSION.md)
+
+## Individual submission
+This repository is the challenge specification. Create your own delivery repository named `MTL-IND-BI-005-<your-handle>` (or equivalent), invite your designated Mettelo reviewer, follow the repository structure, complete the final submission template, tag `v1.0-mettelo-submission`, and submit its URL. Work independently and declare external or AI-assisted contributions. Do not submit credentials or large raw files.
+
+## Scope boundary
+No demand forecasting, purchase-order execution, supplier ranking, margin claims or live inventory access. Sample database is fictional.
+
+---
+**Mettelo — Built for What’s Next**
