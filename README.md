@@ -14,6 +14,13 @@ This is a bounded, simulated professional assignment using published data. You a
 
 ## 2. Start here: get the data
 
+**Download first:** [Data download and access guide](data/DOWNLOAD_GUIDE.md) — direct file links, alternate publisher routes, exact file choices, large-file handling and first data check.
+
+- [Standard BACPAC (61 MB; smaller)](https://github.com/microsoft/sql-server-samples/releases/download/wide-world-importers-v1.0/WideWorldImporters-Standard.bacpac)
+- [Standard SQL Server BAK (127 MB)](https://github.com/microsoft/sql-server-samples/releases/download/wide-world-importers-v1.0/WideWorldImporters-Standard.bak)
+
+
+
 **Dataset:** [Microsoft Wide World Importers SQL Server sample database (fictional wholesale operations)](https://learn.microsoft.com/en-us/sql/samples/wide-world-importers-oltp-install-configure).
 
 1. Open Microsoft's [WideWorldImporters installation instructions](https://learn.microsoft.com/en-us/sql/samples/wide-world-importers-oltp-install-configure), then the [official sample release](https://github.com/Microsoft/sql-server-samples/releases/tag/wide-world-importers-v1.0).
