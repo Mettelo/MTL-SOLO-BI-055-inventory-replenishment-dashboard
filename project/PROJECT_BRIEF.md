@@ -1,4 +1,4 @@
-# Project Brief — MTL-SOLO-BI-005
+# Project Brief — MTL-SOLO-BI-055
 
 ## 1. Business context
 A wholesaler holds stock across products but the supervisor cannot quickly see which stock items have reached their reorder threshold. A compact exception report should support purchasing review without automatically placing orders.
