@@ -2,7 +2,7 @@
 
 Participant: [complete]
 
-Master specification URL: https://github.com/Mettelo/MTL-IND-BI-005-inventory-replenishment-dashboard (record reviewed commit; use current canonical URL if renamed.)
+Master specification URL: https://github.com/Mettelo/MTL-SOLO-BI-055-inventory-replenishment-dashboard (record reviewed commit).
 
 Delivery repo/commit/tag/date: [complete] — final tag `v1.0-mettelo-submission`
 
